@@ -1,0 +1,5 @@
+This is main page of ecalj package,
+which is a first-principle electronic structure calculations.
+Its has some unique features, especially in the quasiparticle self-consitent GW method
+in the PMT (LMTO+LAPW) method.
+Old home page is at [ecal old home page](http://pmt.sakura.ne.jp).

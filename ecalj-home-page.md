@@ -1,1 +1,0 @@
-Old home page is at [ecal old home page](http://pmt.sakura.ne.jp)
