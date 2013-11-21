@@ -1,3 +1,1 @@
-# Welcome to the ecalj wiki!
-
-Old home page is at http://pmt.sakura.ne.jp
+Old home page is at [ecal old home page](http://pmt.sakura.ne.jp)
