@@ -1,0 +1,1 @@
+takao kotani @ tottori,Japan
